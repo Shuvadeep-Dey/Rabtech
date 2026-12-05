@@ -1,0 +1,42 @@
+{
+    "generated_at": "2026-12-05T13:27:59.078339+00:00",
+    "computer": "SHUVADEEP",
+    "operating_system": "Windows-11-10.0.26200-SP0",
+    "overall_status": "warning",
+    "checks": [
+        {
+            "name": "Python Version",
+            "status": "success",
+            "version": "3.14.3",
+            "implementation": "CPython",
+            "executable": "C:\\Users\\shuva\\OneDrive\\Desktop\\Packaged CLI Diagnostics Tool\\.venv\\Scripts\\python.exe"
+        },
+        {
+            "name": "Disk Space",
+            "status": "success",
+            "total_gb": 456.28,
+            "used_gb": 113.34,
+            "free_gb": 342.94,
+            "free_percent": 75.16
+        },
+        {
+            "name": "Environment Variables",
+            "status": "success",
+            "configured": {
+                "PATH": true,
+                "HOME": false,
+                "USERPROFILE": true,
+                "VIRTUAL_ENV": true
+            }
+        },
+        {
+            "name": "Developer Tools",
+            "status": "warning",
+            "installed": {
+                "git": true,
+                "python": true,
+                "pytest": false
+            }
+        }
+    ]
+}

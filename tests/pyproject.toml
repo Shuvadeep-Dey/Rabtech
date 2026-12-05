@@ -1,0 +1,24 @@
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "packaged-cli-diagnostics"
+version = "1.0.0"
+description = "A Python command-line computer diagnostics tool"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+diagnostics-tool = "diagnostics_tool.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["diagnostics_tool*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

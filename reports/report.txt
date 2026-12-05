@@ -1,0 +1,30 @@
+PACKAGED CLI DIAGNOSTICS REPORT
+========================================
+Computer: SHUVADEEP
+Operating System: Windows-11-10.0.26200-SP0
+Overall Status: warning
+Generated At: 2026-12-05T13:27:59.078339+00:00
+
+DIAGNOSTIC RESULTS
+----------------------------------------
+
+Python Version
+Status: success
+version: 3.14.3
+implementation: CPython
+executable: C:\Users\shuva\OneDrive\Desktop\Packaged CLI Diagnostics Tool\.venv\Scripts\python.exe
+
+Disk Space
+Status: success
+total_gb: 456.28
+used_gb: 113.34
+free_gb: 342.94
+free_percent: 75.16
+
+Environment Variables
+Status: success
+configured: {'PATH': True, 'HOME': False, 'USERPROFILE': True, 'VIRTUAL_ENV': True}
+
+Developer Tools
+Status: warning
+installed: {'git': True, 'python': True, 'pytest': False}
